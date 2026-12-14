@@ -235,6 +235,15 @@ def solve(data):
 
 
 def main():
+    """Kernel entrypoint.
+
+    Grading mode: read the first ``/input/*.in`` file (sorted by name),
+    solve every graph in that batch, and write the answers to the
+    matching ``/output/<id>.out`` file, one integer per line.
+    Local mode (no ``/input`` directory or no ``.in`` files): read the
+    same batch format from stdin and write the answers to stdout,
+    which is handy for quick sample checks without touching /input.
+    """
     names = []
     if os.path.isdir("/input"):
         names = [f for f in os.listdir("/input") if f.endswith(".in")]
