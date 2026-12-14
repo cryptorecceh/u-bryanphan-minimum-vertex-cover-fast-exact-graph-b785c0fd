@@ -1,5 +1,11 @@
 # Minimum Vertex Cover: Fast Exact Graph Kernel
 
+[![make.fun](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+![rank](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/cryptorecceh/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/cryptorecceh/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/reward.svg)
+
+Built for the [make.fun bounty](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd).
+
 Exact minimum vertex cover sizes for a batch of undirected graphs
 (N ≤ 40, T ≤ 64), in pure Python (standard library only).
 
